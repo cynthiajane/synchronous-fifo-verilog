@@ -120,6 +120,22 @@ The FIFO storage was inferred using flip-flops in this generic synthesis result 
 
 The complete synthesis report is available in `synthesis/fifo_synthesis.txt`.
 
+## Physical Design Results
+
+Tool: OpenLane
+
+| Metric | Result |
+|---|---:|
+| Core Area | 7214.42 µm² |
+| Die Area | 10458.10 µm² |
+| Standard Cell Area | 4805.86 µm² |
+| Instance Utilization | 66.61% |
+| Macro Area | 0 µm² |
+| Unmapped Cells | 0 |
+
+These values represent the initial physical-design
+implementation of the synchronous FIFO.
+
 ## Tools and Technologies
 
 - Verilog HDL
